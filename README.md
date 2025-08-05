@@ -24,7 +24,7 @@ You can also just clone this repository directly if you do not want to track you
 #### Clone the repository
 
 ```shell
-git clone git@git.try.moe:linyang/AstroNvim.git ~/.config/nvim
+git clone git@github.com:ly95/AstroNvim.git ~/.config/nvim
 ```
 
 #### Start Neovim
